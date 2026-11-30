@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-11-30（晚间轮）
+
+- 新增 7 条：真人 1、二次元 3、其它 3。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 10 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 1 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 跳过：@tyappynogenkai 两条帖（影子内衣时装系列、内衣着装观众，尺度偏成人）；@zaihexx 教室踮脚够书角色卡（校服 + 白丝，学生性感化）；@yumey4183 豹纹蝴蝶结内衣衣装、@Poya_no_heya「ちょっぴりえっち」圣诞漆皮衣装、@HaluAIArt「セクシ〜」Grok Imagine 视频（尺度偏成人）；@NayaVerseee 两条 prompt share（湿透白衬衫举高、常春藤紧身衣「seductive」凝视，看不准就跳过，与前几轮同类处理一致）；@ThiThaoTri17219 三段人像短 prompt（出浴、滑落肩头、真丝吊带，尺度偏成人）；@buoy_jp 偶像养成手游主页 prompt（女版成片胸口开得较大、角色年龄看不准）；@seisei_ai_1st 视频模型对比（引用的源图 prompt 为系带比基尼）；@_luna000_m 多条情侣/衣装帖（prompt 只在图片卡里，无文字版；同作者今晨 PR #23 已收一条）；@DrSadek_ Seedream vs GPT 角色设定表、@WolfRiccardo 六模型车标、@CandyTravelight 等多模型「同一 prompt 对比」帖；@Lucky_On_Fleek（prompt 只在外链）；@lighthouse42f 等大量「Grok Imagine prompt:」视频帖（正文无 prompt 原文）；@michaelrabone、@heathergreen 等以 --sref 代码为主的帖；@RachidSettas、@cheery9998、@DecopyAI 等教程/工具推广帖。
+- 本轮已避开 main、开放 PR #23（今晨 curate/2026-11-30）及 curate/2026-10-29 至 curate/2026-11-30 各分支中已收录的帖子。
+
 ## 2026-11-27（晚间轮）
 
 - 新增 8 条：真人 2、二次元 2、其它 4。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
