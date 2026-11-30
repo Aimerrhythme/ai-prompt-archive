@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-11-30
+
+- 新增 6 条：真人 1、二次元 4、其它 1。本轮无视频条目。
+- 新增图片 12 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`。
+- README 索引表加入本轮条目。
+- 跳过：@tyappynogenkai「影」内衣系列（内衣题材，画风人物面相偏幼，看不准就跳过）与同作者くノ一大蛤蟆帖（prompt 含「着崩れて紅潮」等暗示描写，按保守原则不收）；@SakiH_AI Nano Banana Pro 人像（prompt 写半解薄纱衬衫滑落双肩）；@sabzar_Ai 金色雨中起舞人像（湿透薄纱短裙，与前几轮同类处理一致）；@glenaunreal / @GlenajennerAi 名人 Nano Banana Pro 帖（prompt 在付费链接后）；@I2yqnI 人鱼旗袍衣装帖（prompt 只在图片里）；@rin_ai_daily 发型合集（转述他人 prompt）与摄影技法图鉴（只在图片里）；@mirror_bob_、@DrSadek_、@Sleaper_ 等多模型对比帖；@Aiminithoughts Grok Imagine 视频（线程中取不到 prompt 原文）；@nataliexbz、@adam_james_hill、@abs_crea8or 等营销/推广帖；@Diplomeme 歌单人像（平台推广帖）。
+- 本轮已避开 main、开放 PR #4–#7、#9–#22 及 curate/2026-10-29 至 curate/2026-11-27 各分支中已收录的帖子。
+
 ## 2026-11-27（晚间轮）
 
 - 新增 8 条：真人 2、二次元 2、其它 4。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
