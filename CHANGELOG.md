@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-01（晚间轮）
+
+- 新增 8 条：真人 1、二次元 4、其它 3。本轮无视频条目。
+- 新增图片 14 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；无视频截图。
+- README 索引表加入本轮条目。
+- 跳过：@tyappynogenkai 影子内衣时装系列（L1.6k，尺度偏成人；同作者「影があったら光もある」续作同理）；@NayaVerseee 火星港口「spacesuit peeled down / bare back」与常春藤温室两条（尺度偏成人，看不准就跳过）；@abulu8 茶杯浴缸剪影（prompt 写「seductive」，看不准就跳过）；@momocon_ai 深 V 毛衣人像（强调锁骨与身材，尺度偏成人）；@tokime88507068 阳台晾衣（prompt 含臍、内衣、腰卷浴巾）；@aluhisuialu「服あり」版本（暗示另有无衣版本）；@Aiminithoughts Grok Imagine 变身铠甲视频（封面为高开衩露腹红色战甲女性，尺度偏成人，其余同系列 prompt 也很短）；@yumey4183 豹纹内衣、@Poya_no_heya「ちょっぴりえっち」圣诞衣装（尺度偏成人）；@GlenajennerAi / @Glenajenner 三条名人 Nano Banana Pro 图（prompt 只在付费外链，属推广）；@luneria_veil 绘本世界衣装（声明「二次配布×」）；@rigo_abc 和风兔女郎（声明禁止二次配布，且尺度偏成人）；@milktea__honey 化妆盘杂志、@Luka_zeta 两条、@Bailey_Liqueur（prompt 只在外链/note）；@_luna000_m 多条情侣帖（prompt 只在图片卡里，无文字版）；@imhealmachine Niji 8 角色设定、@umesh_ai（以 --sref 代码为主）；@GlitterPixely Grok Imagine 视频（未给出 prompt）；@CandyTravelight、@WolfRiccardo、@dreamframes_ai、@Kat_0603 等多模型「同一 prompt 对比」帖；@MrPromptStudio 短剧、@DrSilentAlways（prompt 在 Telegram）、@DecopyAI、@storysku 等推广帖。
+- 本轮已避开 main、开放 PR #24（今晨 curate/2026-12-01）及 curate/2026-10-29 至 curate/2026-12-01 各分支中已收录的帖子（含同作者 @AIXyu1v 的「たい焼きのお布団」）。
+
 ## 2026-11-30（晚间轮）
 
 - 新增 7 条：真人 1、二次元 3、其它 3。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
