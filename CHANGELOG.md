@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-01
+
+- 新增 6 条：真人 1、二次元 3、其它 2。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 13 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 1 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 跳过：@tyappynogenkai 影子内衣 / 棱镜内衣时装系列（Q 版圆脸画风 + 内衣，年龄观感拿不准）与大蛤蟆舌上的くノ一（「着崩れて紅潮」暗示向）；@alicehan_ai 高尔夫练习场 JSON（「youthful sweet rounded face」+ 超短裙低机位）；@NayaVerseee 两条 prompt share（常春藤紧身衣「seductive」、太空服褪到腰间裸背，与前几轮同类处理一致）；@yumey4183 豹纹内衣衣装、@Poya_no_heya「ちょっぴりえっち」圣诞衣装（尺度偏成人）；@Glenajenner（付费墙系）；@luneria_veil（作者声明「二次配布×」）；@_luna000_m 多条（prompt 只在图片卡里）；@milktea__honey 彩妆衣装、@luluccq、@buoy_jp（prompt 在外链）；@DrSilentAlways（prompt 在 Telegram）；@Wivyai、@abs_crea8or、@SassyGirl394 等多模型对比帖；@nataliexbz、@birmeya、@Joyingeth、@adam_james_hill 等营销 / 平台推广视频帖。
+- 本轮已避开 main 及各 curate/* 分支、开放 PR 中已收录的帖子。
+
 ## 2026-11-30（晚间轮）
 
 - 新增 7 条：真人 1、二次元 3、其它 3。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
