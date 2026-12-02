@@ -1,5 +1,14 @@
 # 更新记录
 
+## 2026-12-02
+
+- 新增 6 条：真人 2、二次元 3、其它 1。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 9 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 2 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 复核上轮备选：@AIXyu1v 2127402276558115019 已在 2026-12-01 收录，跳过；@Just_Anika_Here 2127394722188783619 合格，本轮收录；@AIXyu1v 2125787889506394140（ブロッコリー担当）合格但同作者本轮已收两条，留待下轮。
+- 跳过：@Le_Tavernicole「IVORY GOSSAMER」衣装 prompt（prompt 含 lingerie / 透视丝绸 / 过膝蕾丝袜，尺度偏成人）与「THROUGH DIFFERENT EYES」色觉模拟 prompt（示例图多为深 V / 比基尼式上衣，另有一张迷你裙 + 过膝袜角色年龄看不准）；@milktea__honey 化妆盘杂志、@Nuko5rcd 动物针织家居服（prompt 只在 note 外链）；@_luna000_m 多条情侣帖（prompt 只在图片卡里）；@luneria_veil、@rigo_abc（声明禁止二次配布）；@Poya_no_heya「ちょっぴりえっち」圣诞衣装、@NayaVerseee 火星港口（尺度偏成人，与前几轮同类处理一致）；@UNCgirl33、@PennyMaga1、@TexasStrong59、@88breess、@DigitalManSteve、@LoveAiko2003 等转用他人 prompt 的 QT 帖（非原作者）；@AiwithSaif7 VFX 视频（「free prompt below」但线程中取不到作者 prompt 原文）；@Glenajenner（名人图，prompt 走付费外链）、@DrSilentAlways（prompt 在 Telegram）；@CandyTravelight、@Kat_0603、@Kew_95wtf、@WolfRiccardo、@Liuhua、@TheKingOfStank 等多模型「同一 prompt 对比」帖；@lighthouse42f 等「Grok Imagine prompt:」视频帖（正文无 prompt 原文）；@cheery9998、@Bogzabs96、@DecopyAI、@storysku 等教程 / 工具推广帖；@claire44 铅笔素描人像（L16，互动偏低，留作备选）。
+- 本轮已避开 main 及 curate/2026-10-29 至 curate/2026-12-01 各分支中已收录的帖子。
+
 ## 2026-12-01（晚间轮）
 
 - 新增 8 条：真人 1、二次元 4、其它 3。本轮无视频条目。
