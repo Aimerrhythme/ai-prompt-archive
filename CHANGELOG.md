@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-02（晚间轮）
+
+- 新增 10 条：真人 5、二次元 5、其它 0。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 15 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 2 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 跳过：@tyappynogenkai 街头内衣采访、构造色竞泳泳衣、切子内衣睡衣三条（尺度偏成人），同作者焦散衣装（半透明衣装，看不准就跳过）；@himari__pro 银杏叶迷你裙（强调大腿，尺度偏成人）；@BaseLofi888 哥特圣诞礼服（部分图突出胸部与腿部姿势，年龄观感不确定）；@alicehan_ai 多条（prompt 写明丰满身材与暴露穿着）；@gatagata0509 Grok 视频（成人向）；@SeeratFatima112 Seedance 校园霸凌场景；@ikiteiku_arai 牵手（制服风百褶裙 + 及膝袜，互动低）；@Glenajenner / @glenaunreal 名人图（prompt 放付费链接）；多条「prompt 在 Telegram / 评论领取 / 付费链接」引流帖（@zoralythic、@DrSilentAlways、@Eshika43、@AiSparks12 等）；@RachidSettas 宠物春联（无 prompt 原文）等，共约 25 条。
+- 本轮已避开 main、开放 PR #4–#7、#9–#25（含今晨 PR #25 curate/2026-12-02）及其他历史 PR 分支中已收录的帖子。
+
 ## 2026-12-01（晚间轮）
 
 - 新增 8 条：真人 1、二次元 4、其它 3。本轮无视频条目。
