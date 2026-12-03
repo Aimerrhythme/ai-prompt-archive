@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-03（晚间轮）
+
+- 新增 11 条：真人 5、二次元 4、其它 2。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 17 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 2 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 跳过：@collect24995 多条（圧力検査、グラビア指導、大胆な服装雑誌等，尺度偏成人）；@rexxarbpk 足フェチ / わいせつ犯 Grok 教程（成人向）；@bobbizyo キス顔、@Plump_Venus 鎖骨、@BijoPromptLab ランジェリー、@DeepBlueX0「南半球」穿搭、@alicehan_ai 放課後 detention / satin（尺度偏成人）；@aobakako88 衣装 ALT（prompt 含 cleavage / bare body）；@SakiH_AI 屋上駐車場（unbuttoned 薄雪纺衬衫 + flirtatious，看不准就跳过）；@tachibana___bnn（帖文提及リョナグロ）；@AI_money_club（密闭空间穿裙背影，偷拍感）；@kawagoe_ai「放課後」、@AI_Kei75 schoolgirl 与试衣间合影、@SSSS_CRYPTOMAN 女子高生篮球动画、@AiWithSania 校服少女摩天轮短片（学生角色 / 年龄存疑）；@zt_nemumi みかん衣装（作者声明禁止再配布）；@GlenajennerAi / @Glenajenner 名人图（prompt 未在帖内公开）；@Le_Tavernicole（prompt 放 Pastebin 外链）；@BurariLab（prompt 来自他人、未公开）；@dreamydigiarts（weryai 推广链接）、@tabishyt21 Kling 宣传海报、@shenxiankk / @ChrisHKAI / @HeLi8866 汇总与引流、MAGI-2 / Muse / OpenDesign / Renoise 等推广帖；@Aiminithoughts 多条（prompt 极短、本作者近期已多次收录）等，共约 35 条。
+- 本轮已避开 main、开放 PR #4–#7、#9–#26（含今晨 PR #26 curate/2026-12-03）及其他历史 PR 分支中已收录的帖子。
+
 ## 2026-12-02（晚间轮）
 
 - 新增 10 条：真人 5、二次元 5、其它 0。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
