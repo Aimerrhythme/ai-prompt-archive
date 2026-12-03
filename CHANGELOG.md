@@ -1,5 +1,14 @@
 # 更新记录
 
+## 2026-12-03
+
+- 新增 6 条：真人 1、二次元 4、其它 1。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 15 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 1 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 复核上轮备选：@AIXyu1v 2125787889506394140（ブロッコリー担当）与 2127601096826957951（ワッフル専門店）仍合格，但同作者本轮已收「トランプメイド／バトラー」，继续留待下轮；@Mizeryhuntr 2127546541833609340（prompt 在评论区，本轮未能取到作者回复原文）、@TeNga_zeta 2127604679253409801（无作者回复，prompt 只在外链/图里）跳过；@claire… 尾号 955468 的帖本轮未能检索到完整 id。
+- 跳过：@Zarnab_with_Ai Seedance 3D 吃火锅短片（角色低胸、结尾「卧室场景」带暗示，年龄观感不确定）；@kau_0518_ 赤裸上身出汗衣装、@collect24995「大胆服装」杂志页与「压力检查」、@Plump_Venus 锁骨、@NayaVerseee 浴缸歌剧、@abulu8 茶杯浴缸（prompt 写「seductive」）、@ThiThaoTri17219 旗袍（「restrained sensuality」）、@SakiH_AI 敞开薄衬衫等（尺度偏成人或看不准）；@tyappynogenkai 两条（同前几轮处理）；@buoy_jp 偶像 SSR 卡（年龄观感不确定，同前轮）；@sun222_v、@luluccq、@Luka_zeta（prompt 只在外链）；@GlenajennerAi / @Glenajenner / @glenaunreal 名人图（付费链接）；@TechieBySA Seedance 视频（回复里只有外链，无 prompt 原文）；@KrishnaBio1、@AiWithSania、@JohnBoltontd（prompt 不在正文/外链）；@CandyTravelight、@PrecedentAI、@LydiaNotesAI 等多模型对比帖；@lighthouse42f 等「Grok Imagine prompt:」无原文视频帖；@greenAI0709、@LolloSe、@hikaridoujinn 等借用他人 prompt 的转作帖；@RachidSettas、@chlovelyn、@dapeng667 等推广帖。
+- 本轮已避开 main、开放 PR（含 #25 curate/2026-12-02）及 curate/2026-10-29 至 curate/2026-12-01 各分支中已收录的帖子。
+
 ## 2026-12-02（晚间轮）
 
 - 新增 10 条：真人 5、二次元 5、其它 0。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
