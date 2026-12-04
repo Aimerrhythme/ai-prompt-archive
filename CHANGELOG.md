@@ -1,5 +1,14 @@
 # 更新记录
 
+## 2026-12-04
+
+- 新增 6 条：真人 2、二次元 4、其它 0。本轮无视频条目。
+- 新增图片 16 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；无视频截图。
+- README 索引表加入本轮条目。
+- 收录上轮备选中复核合格的 3 条（@AIXyu1v 限定マジックセット、@onlydoctorswr 衣装シルエット、@emilian000033 wedding），另新增 @momoka_saotome2、@CyberTotal2026、@Korgamiai 各 1 条。
+- 跳过：@tyappynogenkai 内衣厂运动会拔河（尺度偏成人、题材带性暗示）及同作者另两条 ALT 帖；@sumeshino_moto 水母睡衣（床上 + 睡衣 + 脸红，二次元角色年龄看不准）；@LowAngleMuse 深夜温泉「浴衣を脱い」（うちの子，年龄看不准）；@BaseLofi888 哥特圣诞裙（同系列此前因年龄观感跳过）；@setsuna_kuroki、@7JBXRS7ohj24965、@V6GyniodAT71316、@LolloSe、@03abe_takashi、@BurariLab 等借用他人 prompt 的转作帖；@oteranosekai 试穿帖（作者此前声明禁止再配布）；@ayjaystyle、@ViralOps_ 等多模型同 prompt 对比帖；@tabishyt21 Kling 宣传海报、@ghosstty_ / @hurricodes 等营销推广帖；@nai_Reality0714（prompt 另放 note 外链）等。
+- 上轮备选中 @AIXyu1v ブロッコリー担当（11-26，较旧）、ワッフル専門店（12-01）与 @the_xandict Evil Chibi 本轮未收，留作下轮备选。
+
 ## 2026-12-03（晚间轮）
 
 - 新增 11 条：真人 5、二次元 4、其它 2。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
