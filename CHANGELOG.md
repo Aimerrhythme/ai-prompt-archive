@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-04（晚间轮）
+
+- 新增 11 条：真人 3、二次元 5、其它 3。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 23 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 1 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 跳过：@chichipuijaian Grok Imagine（ALT 为成人向近景）；@yumey4183 熊耳格子内衣与圣诞衣装（尺度偏成人）；@comback_nao6、@morganxu45（NSFW / 破甲向）；@Yudetamagooo_o 制服与姿势集、@VickyXU05 双人圣诞数码相机、@Shunmin_1452 贴玻璃脸、@Luka_zeta、@EbiYuiTen 等（prompt 只在 note/外链）；@aether_uiux 网页设计（回复链到 SceneAI 提示词库，属推广）；@liluocheng13 多模型同一 prompt 对比测验；@Viniai_ / @itsshara_ai 等「This AI video is an Absolute Masterpiece」Seedance 模板帖；@jirihin_ai「ショタ執事」（年龄存疑，直接跳过）；@wquguru MAGI-2 变装视频（封面为高暴露时装造型，尺度偏成人）；@hansolo00225 手办（其中一张暗黑法师开叉暴露，尺度偏成人）；@his_ui12 PixAI 耳机鱼眼构图（其中一张人物年龄观感不确定，看不准就跳过）；@Chenfacai0、@Lam_Xcom、@daodao166888、@RachidSettas、@mash3ry 等网站/教程/带货推广；@Preda2005（旧照中有儿童，且未给出可复用文字 prompt）；@Novasynthetica、@PCasino73066、@antrospike 等衣装分享（尺度或来源不确定）；@milktea__honey 化妆广告（无公开文字 prompt，前轮同类已因外链跳过）等，共约 40 条。
+- 本轮已避开 main、开放 PR #4–#7、#9–#27（含今晨 PR #27 curate/2026-12-04）及其他历史 PR 分支中已收录的帖子。
+
 ## 2026-12-03（晚间轮）
 
 - 新增 11 条：真人 5、二次元 4、其它 2。其中视频条目 2 条（只留原帖链接和截图，不存视频文件）。
