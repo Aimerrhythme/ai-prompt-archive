@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-07（晚间轮）
+
+- 新增 10 条：真人 4、二次元 3、其它 3。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
+- 新增图片 24 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频截图 1 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 跳过：@chichipuijaian Grok 画像祭り第 2 弹（ALT prompt 为露骨成人向）；@storage_img 两条（伸舌 + 他人托下巴 / 内衣自拍，尺度偏成人）；@pocky2914（双马尾 + 开衫百褶裙的倒地「介助」场景，年龄观感与尺度均拿不准）；@aobakako88（ALT 衣装为敞开衬衫露腰）；@GPTImageBiLab 更衣室兔女郎、@Lulu_2nya0 手铐束缚、@pom_nvn 性感圣诞衣装、@Zackjpnman 短款胸衣（尺度偏成人）；@iskunzhenbai AI 公司图标娘（臀部特写构图，尺度偏成人）；@Davidvsrlbi 银龙收藏卡（半透明纱裙 + 人物年龄观感不确定）；@AI_Kei75「young girl」、@Tungskenichi（prompt 写 18 岁，看不准就跳过）；@ArtistaNozomu 彩绘玻璃（作者声明再配布禁止）；@nanashisans 衣装、@Yudetamagooo_o、@Luka_zeta（prompt 只在外链 / note）；@CryptoEggmen 中华まん（prompt 在高亮动态，帖内无原文）；@ArdenAI07、@Gno_mad、@HauntedAnime、@_Mira_Z_、@justice_Y2025 等（帖内及自回复均无可用 prompt 原文）；@DrSilentAlways、@zoralythic（prompt 在 Telegram）；@shenxiankk / @ggboy16888 / @dapeng667 / @facaishijia / @wfg8888 等网站与 Skill 推广、@0xaditin DESIGN.md（非生图）、@Aiminithoughts「Absolute Masterpiece」模板帖等，共约 45 条。
+- 本轮已避开 main、开放 PR #4–#7、#9–#27 及其他历史 PR 分支中已收录的帖子。
+
 ## 2026-12-04（晚间轮）
 
 - 新增 11 条：真人 3、二次元 5、其它 3。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
