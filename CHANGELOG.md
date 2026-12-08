@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-08（晚间轮）
+
+- 新增 11 条：真人 3、二次元 3、其它 5。其中视频/动图条目 3 条（Seedance 视频 2 条 + 带动图的图片帖 1 条；只留原帖链接和封面截图，不存视频文件）。
+- 新增图片 22 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频/动图截图 3 张，存于 `media/video-stills/`。
+- README 索引表加入本轮条目。
+- 跳过：@NayaVerseee 两条（羽毛扇遮体 / 只穿围裙的裸背，尺度偏成人）；@chichipuijaian Grok 画像两条（同系列前轮 ALT 为成人向）；@chinaharuHH「社長、書類落ちますよ」秘书视角、@tyappynogenkai 酒蔵麹室「非常に軽装」、@iamdomprompt 玫瑰花瓣高定 + 透明绑带、@echigatari 触手题材（尺度偏成人）；@tknk_0 寝相が悪い睡姿（床上大字睡姿、角色年龄观感不确定，看不准就跳过）；@snow_x15x 四格亲脸颊（角色年龄观感不确定）；@celestia_hoshi 学院制服迷你裙 + 「youthful」面孔战斗视频、@momocon_ai 兔耳低双马尾（年龄观感存疑）；@RockGrokAI Giger 风妖精（身体与管线融合的 body-horror）；@ShamshadMa75100 铅笔素描（帖内 prompt 被截断，不完整）；@zoralythic 四条、@DrSilentAlways（prompt 在 Telegram）；@Yudetamagooo_o 三条（prompt 只在 note）；@mythstudio_、@azed_ai、@umesh_ai、@mansfieldrv6、@mvUejQ5u7m30155、@nonameoasis 等（写着 prompt below / in comments，但搜索不到作者自回复原文）；@MattHProgrammer、@noahduck283（非生图 prompt / 工作流长文）；@dreamydigiarts（weryai 推广）、@Chengzilhy（Higgsfield HappyWan 推广向）、@kaveo_tive / @velatvmcp 多模型对比（无 prompt 原文、互动极低）等，共约 40 条。
+- 本轮已避开 main、开放 PR #4–#7、#9–#27 及其他历史 PR 分支中已收录的帖子。
+
 ## 2026-12-07（晚间轮）
 
 - 新增 10 条：真人 4、二次元 3、其它 3。其中视频条目 1 条（只留原帖链接和截图，不存视频文件）。
