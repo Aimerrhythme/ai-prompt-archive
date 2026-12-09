@@ -1,5 +1,14 @@
 # 更新记录
 
+## 2026-12-09（晚间轮）
+
+- 新增 11 条：真人 4、二次元 3、其它 4。其中视频条目 2 条（Grok Imagine 短片；只留原帖链接和封面截图，不存视频文件）。
+- 新增图片 52 张（pbs.twimg.com 原图 name=orig），存于 `media/images/`；视频封面截图 2 张，存于 `media/video-stills/`。
+- 本轮热点是 Nano Banana 3 发布后的同题对比，收录了其中帖内/自回复给出完整 prompt 原文的几组（@ZondarkAI 九组、@xulijian1994 六模型、@simonecanciello、@Andy_whhh）。
+- README 索引表加入本轮条目。
+- 跳过：@aidayoooo5「さめにー」（ALT 为露骨成人向）；@nannanzohzoh 比基尼圣诞（作者自述成人向）；@huahuansfw1「送福」提示词挑战（性暗示）；@NayaVerseee 两条（只穿围裙 / 只穿芭蕾纱裙的裸背，尺度偏成人）；@nanashisans 赤いパンツドレス与赤頭巾と狼（目视为大幅露胸 / 高开衩吊袜带，尺度偏成人）；@natsukuru__ai（ALT 含内衣外露与胸围可调项）、@yxbqb 温泉浴巾「童顔」（年龄观感与尺度拿不准）；@YrAn1n「ぺたんと座る」M 字坐、@eru_1113v_v 蹲姿分腿的「cute girl」（年龄观感存疑）；@lordknight_ai「Little Girl」；@fanju_ai 时间停止视频（男性定住女性后触碰的非自愿桥段）、@ZentrixHQ 束缚实验台上的真菌变异恐怖片（拿不准就跳过）；@NoelGhostDays 变颜多米诺（ALT 接近字数上限、疑似截断，且含伸舌变颜）、@grmchn4ai 角色设定表（ALT 924 字疑似被截断）；@rin_ai_daily 两条、@a8zeta8i、@potepote8888、@Nyon_owo、@Pon_ta4、@AiwithQasi、@icemilk007 表情 16 选（prompt 在外链 / note / 文档）；@saber_kurama、@qW8n40tP5N48525、@MrLarus、@kyukif6593、@LuminaBench 等（写着评论区有 prompt，但检索不到作者自回复原文）；@0x_zyven、@sulfursz、@Mr_Shahbaz_Ai、@AItechscarlett、@szounft、@manaimovie、@xc5_ 等 HappyWan / 工具推广帖；@sab8a、@gingerpreneur1、@Inmerson、@TqMiracle18260 等纯对比帖（无 prompt 原文）等，共约 50 条。
+- 本轮已避开 main、开放 PR #4–#7、#9–#27 及其他历史 PR 分支中已收录的帖子。
+
 ## 2026-12-08（晚间轮）
 
 - 新增 11 条：真人 3、二次元 3、其它 5。其中视频/动图条目 3 条（Seedance 视频 2 条 + 带动图的图片帖 1 条；只留原帖链接和封面截图，不存视频文件）。

@@ -48,6 +48,17 @@ docs/entry-convention.md          字段与模板
 
 | 入库日期 | 条目 | 标签 | 模型/工具 | 作者 / 原帖 |
 | --- | --- | --- | --- | --- |
+| 2026-12-09 | [法式复古书房里的写实人像：米白针织开衫、三点整的挂钟、三只不同水位的杯子与「一指红、一指波点」的指甲（六模型同一提示词）](entries/2026-12-09/2130468549370187948.md) | 真人 | Nano Banana 3 / ChatGPT Image 2.6 / MiniMax H3 / 豆包 Seedream 5.5 / Meta Muse Image / Grok Imagine Image 2.0（作者按图序标注，同一提示词） | [@xulijian1994](https://x.com/xulijian1994/status/2130468549370187948) |
+| 2026-12-09 | [梦幻东方古装侧脸肖像：闭眼微启唇、风中散落的发丝与珍珠耳坠，红蓝金纹样长袍（五模型同一提示词 + 色卡配色逻辑图）](entries/2026-12-09/2130586813890957755.md) | 真人 | Grok / ChatGPT / Midjourney / Gemini / Qwen（作者标注，同一提示词；图片顺序与文字顺序不对应） | [@liluocheng13](https://x.com/liluocheng13/status/2130586813890957755) |
+| 2026-12-09 | [黄昏阿尔卑斯雪山手机抓拍：戴酒红毛线帽的女性回头眨眼，淡紫粉暮光天空与一弯小月亮（Nano Banana 3 vs GPT Image 2.6）](entries/2026-12-09/2130379137022075200.md) | 真人 | Nano Banana 3（左）/ GPT Image 2.6（右）（作者标注，同一提示词） | [@simonecanciello](https://x.com/simonecanciello/status/2130379137022075200) |
+| 2026-12-09 | [超写实纪实摄影：清晨薄雾中在南方农田里锄地的七旬农村老大爷（Nano Banana 3 vs GPT Image 2.6）](entries/2026-12-09/2130559822584316074.md) | 真人 | Nano Banana 3（上）/ GPT Image 2.6（下）（作者标注，同一提示词） | [@Andy_whhh](https://x.com/Andy_whhh/status/2130559822584316074) |
+| 2026-12-09 | [「画风 50 选」：上传自家角色，让 ChatGPT 生成 5×2 画风参考表，再提议 10 种画风混搭（两段复制即用 prompt）](entries/2026-12-09/2130543045137637494.md) | 二次元 | ChatGPT（作者标注，需上传角色图） | [@icemilk007](https://x.com/icemilk007/status/2130543045137637494) |
+| 2026-12-09 | [「遊園地デート」游乐园约会第一视角：围红围巾的角色隔着露台餐桌把一根薯条递到你面前（可替换任意角色）](entries/2026-12-09/2130282643313061964.md) | 二次元 | 未注明（tag 式 prompt，含权重写法） | [@kebabuma](https://x.com/kebabuma/status/2130282643313061964) |
+| 2026-12-09 | [「ゆるゆる魔女集会」银发长发的成年男性魔法师：黑色三件套 + 彼岸花纹羽织、宽檐魔女帽与烟管（角色 + 服装两段 ALT）](entries/2026-12-09/2130089895775629715.md) | 二次元 | 未注明 | [@nanashisans](https://x.com/nanashisans/status/2130089895775629715) |
+| 2026-12-09 | [Nano Banana 3 vs GPT Image 2.6 九组同题对比：雨后高架上的巨型行星、沙漠闪电熔岩玻璃、地球切面、冰岛黑洞、巨浪、烛光晚宴与「钢铁侠盔甲」名人肖像（九段 prompt）](entries/2026-12-09/2130381504899666001.md) | 其它 | Nano Banana 3（每图上/左）/ GPT Image 2.6（每图下/右）（作者标注，思考等级 high；第 7–9 段带 Midjourney 风格参数） | [@ZondarkAI](https://x.com/ZondarkAI/status/2130381504899666001) |
+| 2026-12-09 | [Midjourney「Troll 化」风格码：--sref 930313042 把任意角色变成红蓝配色的潮玩风巨魔（蝙蝠侠、达斯·摩尔、钢铁侠、白兵等 20 例）](entries/2026-12-09/2130242894325829797.md) | 其它 | Midjourney V8.2（--sref 930313042，作者标注） | [@michaelrabone](https://x.com/michaelrabone/status/2130242894325829797) |
+| 2026-12-09 | [15 秒皮克斯风 3D 喜剧短片：杂货店小店员扑进装满西瓜的购物车冲下陡坡，撞翻集市、飞越喷泉后稳稳停进车位（五个硬切分镜）](entries/2026-12-09/2130382616880685512.md) | 其它 | Grok Imagine（作者标注） | [@STFUnion](https://x.com/STFUnion/status/2130382616880685512) |
+| 2026-12-09 | [15 秒火星峡谷科幻动作片：悬浮摩托冲出岩壁隧道、甩掉三架攻击无人机，在火箭升空的尾焰中飞越悬崖（五个踩鼓点的硬切）](entries/2026-12-09/2130285516360929675.md) | 其它 | Grok Imagine（作者标注） | [@STFUnion](https://x.com/STFUnion/status/2130285516360929675) |
 | 2026-12-08 | [「Good Morning」雾窗肖像：指尖在起雾玻璃上写下 good morning，透过字迹看见裹着亚麻毯捧杯微笑的女性](entries/2026-12-08/2129906036949831776.md) | 真人 | 未注明 | [@abulu8](https://x.com/abulu8/status/2129906036949831776) |
 | 2026-12-08 | [「瓷与墨」东方天女高定肖像：三分之四背影回眸、蓝白丝绸牡丹花冠与水墨晕染裙摆（五模型同一提示词）](entries/2026-12-08/2130140032828936670.md) | 真人 | Grok / Gemini / Midjourney / ChatGPT / Qwen 3.0（作者标注，同一提示词） | [@liluocheng13](https://x.com/liluocheng13/status/2130140032828936670) |
 | 2026-12-08 | [日本街头高机位俯拍街拍：黑色卫衣 + 工装裤的长卷发女性立于人流中央，行人动态模糊（需上传本人参考照）](entries/2026-12-08/2129944140720869596.md) | 真人 | GPT Image 2.6（作者标注） | [@claire44](https://x.com/claire44/status/2129944140720869596) |
